@@ -10,9 +10,7 @@ Computer Science graduate from Bhaktapur, Nepal, interested in **data science an
 - **Data Specialist** at CloudFactory: data quality assurance and data annotation
 - Completed the **Data Analyst using Python** course on DataCamp
 - Currently learning:
-  - Machine learning with scikit-learn (regression, classification)
-  - Advanced SQL for data analysis (joins, window functions)
-  - Data visualisation with Power BI
+  - 100days of  machine learning by CampusX
 -  **Fun Fact:** When I'm not writing code or analyzing datasets, I enjoy tinkering with new technologies, gaming in general.
 
 ---
