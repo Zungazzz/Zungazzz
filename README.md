@@ -19,7 +19,7 @@ Computer Science graduate from Bhaktapur, Nepal, interested in **data science an
 
 | Area | Tools |
 |---|---|
-| Languages | Python, C#, SQL |
+| Programming | Python, C#, SQL |
 | Web development | HTML, Tailwind CSS, Next.js, TypeScript |
 | Data analysis | pandas, NumPy, statistics, Matplotlib, Seaborn |
 | Databases | PostgreSQL, MySQL, MongoDB |
